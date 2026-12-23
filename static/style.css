@@ -1,0 +1,195 @@
+
+/* General page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Main container */
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+/* Main heading */
+
+h1 {
+    color: #263248;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* Common card styling */
+
+.card {
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    text-align: center;
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+/* Add Expense Card - Green */
+
+.add-card {
+    background-color: #e5f7ed;
+    border-left: 6px solid #27ae60;
+}
+
+.add-card h2 {
+    color: #20864b;
+}
+
+/* Expense List Card - Blue */
+
+.expense-card {
+    background-color: #e8f1ff;
+    border-left: 6px solid #3478db;
+}
+
+.expense-card h2 {
+    color: #2863b5;
+}
+
+/* Summary Card - Purple */
+
+.summary-card {
+    background-color: #f1eaff;
+    border-left: 6px solid #8957d5;
+}
+
+.summary-card h2 {
+    color: #7042b5;
+}
+
+/* Total Card - Yellow */
+
+.total-card {
+    background-color: #fff3d6;
+    border-left: 6px solid #e6a817;
+}
+
+.total-card h2 {
+    color: #a87508;
+}
+
+.total-card h1 {
+    font-size: 35px;
+    color: #d18b00;
+}
+
+.total-card p {
+    color: #8c702e;
+}
+
+/* Form styling */
+
+form {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+}
+
+/* Add button */
+
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #20864b;
+    transform: translateY(-2px);
+}
+
+/* Table styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+th {
+    background-color: #34495e;
+    color: white;
+}
+
+td {
+    color: #444;
+}
+
+tr:hover {
+    background-color: #f7f9fc;
+}
+
+/* Responsive design */
+
+@media (max-width: 650px) {
+
+    .container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .card {
+        padding: 18px 12px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input, select, button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 9px 4px;
+    }
+}
